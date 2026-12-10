@@ -5,7 +5,7 @@
 I build reliable data pipelines and turn raw data into insights businesses can act on. My work covers ingestion, transformation, data quality, dimensional modelling and dashboards, on both Databricks and the modern data stack.
 
 ### 🛠️ Core Skills
-- **Data Engineering:** Python, SQL, PySpark, Databricks, Snowflake, dbt
+- **Data Engineering:** SQL, Snowflake, dbt PySpark, Databricks, Python
 - **Cloud & Platforms:** Azure, AWS, Unity Catalog, Delta Lake
 - **Analytics & BI:** Star schema modelling, Power BI, DAX, AI/BI dashboards
 
