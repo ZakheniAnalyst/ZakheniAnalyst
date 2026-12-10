@@ -2,7 +2,7 @@
 
 **Data Engineer | Analytics & BI**
 
-I build reliable data pipelines and turn raw data into insights businesses can act on. My work covers ingestion, transformation, data quality, dimensional modelling and dashboards, on both Databricks and the modern data stack.
+I build reliable data pipelines and turn raw data into insights businesses can act on. My work covers ingestion, transformation, data quality, dimensional modelling and dashboards, on both Snowflake and Databricks and the modern data stack.
 
 ### 🛠️ Core Skills
 - **Data Engineering:** SQL, Snowflake, dbt PySpark, Databricks, Python
